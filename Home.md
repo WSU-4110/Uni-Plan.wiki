@@ -23,11 +23,11 @@ UniPlan is a unified course registration dashboard that consolidates browsing, p
 ## Team Members
 | Name | GitHub | Role |
 |------|--------|------|
-| Jimin Lee | [@clicelee](https://github.com/clicelee) | Team Lead / Scrum Master |
+| Jimin Lee | [@clicelee](https://github.com/clicelee) | Team Lead / Frontend Developer |
 | Alyssa Mobley | [@alyssamoble2004](https://github.com/alyssamoble2004) | Frontend Developer |
 | Zachary Lukas | [@ZacharyLukas](https://github.com/ZacharyLukas) | Backend Developer |
-| Nahyun Kim | [@nahyunkim036](https://github.com/nahyunkim036) | Full-Stack Developer |
-| MD HR Rahman | [@MHRO1Habib](https://github.com/MHRO1Habib) | Backend Developer |
+| Nahyun Kim | [@nahyunkim036](https://github.com/nahyunkim036) | Backend Developer |
+| Habib Rahman | [@MHRO1Habib](https://github.com/MHRO1Habib) | Backend Developer |
 
 ## Sprint Timeline
 | Sprint | Period | Focus |
@@ -35,7 +35,6 @@ UniPlan is a unified course registration dashboard that consolidates browsing, p
 | Pre-Sprint | 01/27 – 02/10 | Project proposal, requirements gathering, software requirement specification |
 | Sprint 1 | 02/10 – 02/19 | Project scaffolding, Login page, Course Search, Parser, Routing, Deployment |
 | Sprint 2 | 02/19 – 03/12 | Design patterns, DB integration, Weekly Schedule, Save/Load plans, Conflict detection |
-| Unit Testing | 03/12 – 03/26 | Unit tests (Assignment 6), CI pipeline, Neon DB migration |
 | Sprint 3 | 03/24 – 04/13 | PDF export, Quick Planner, Admin panel, Available seats, Accessibility |
 
 ## Documentation

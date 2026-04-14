@@ -1,7 +1,7 @@
 # Sprint 3 Planning
 
 ## Sprint 3 Goal
-Deliver advanced features including PDF export, Quick Planner with auto-scheduler, admin panel, available seats display, and accessibility improvements. Migrate database to Neon (cloud-hosted) and complete unit testing with CI pipeline.
+Deliver advanced features including PDF export, Quick Planner with auto-scheduler, admin panel, available seats display, and accessibility improvements. Migrate database to Neon (cloud-hosted).
 
 ---
 
@@ -15,26 +15,11 @@ Deliver advanced features including PDF export, Quick Planner with auto-schedule
 - Alyssa Mobley
 - Zachary Lukas
 - Nahyun Kim
-- MD HR Rahman
+- Habib
 
 ---
 
 ## Sprint 3 User Stories & Tasks
-
-### Unit Testing (Assignment 6)
-
-> Each team member writes 10+ unit tests covering their implemented features.
-
-**Tasks:**
-- Write unit tests for course-related functions (Alyssa)
-- Write unit tests for time parsing and formatting (Nahyun)
-- Write unit tests for user/plan endpoints (Zachary)
-- Write unit tests for password hashing and verification (Habib)
-- Write unit tests for API endpoints (Jimin)
-- Set up CI pipeline with GitHub Actions (Jimin)
-- Reorganize test files into individual modules (Jimin)
-
----
 
 ### FR-10 — PDF Export
 > As a student, I want to export my schedule as a PDF document.
@@ -112,7 +97,7 @@ Deliver advanced features including PDF export, Quick Planner with auto-schedule
 | Alyssa Mobley | PDF export (FR-10), Available Seats frontend, accessibility fixes |
 | Zachary Lukas | Schedule Generator module, Load Plan endpoint, generator bug fixes |
 | Nahyun Kim | Neon DB migration, seating info, admin endpoints, schedule data fixes, time format corrections |
-| MD HR Rahman | Admin override endpoint (FR-18), refactoring |
+| Habib | Admin override endpoint (FR-18), refactoring |
 
 ---
 
@@ -127,7 +112,7 @@ Deliver advanced features including PDF export, Quick Planner with auto-schedule
 | `sprint3_issue#9_clicelee` | 04/06 | Jimin Lee |
 | `sprint3_issue#66_clicelee` | 04/06 | Jimin Lee |
 | `sprint3_issue#65_nahyunkim036` | 04/06 | Nahyun Kim |
-| `feature/fr18-overrides` | 04/07 | MD HR Rahman |
+| `feature/fr18-overrides` | 04/07 | Habib |
 | `sprint3_issue#86_nahyunkim036` | 04/08 | Nahyun Kim |
 | `sprint3_issue#8_ZacharyLukas` | 04/09 | Zachary Lukas |
 | `sprint3_issue#87_ZacharyLukas` | 04/09 | Zachary Lukas |
@@ -139,7 +124,6 @@ Deliver advanced features including PDF export, Quick Planner with auto-schedule
 ---
 
 ## Sprint 3 Deliverables
-- Unit tests for all modules with CI pipeline (Assignment 6)
 - PDF export functionality
 - Quick Planner with auto-scheduler and plan comparison
 - Admin panel with role-based authentication and student schedule lookup
@@ -154,7 +138,6 @@ Deliver advanced features including PDF export, Quick Planner with auto-schedule
 
 ## Sprint 3 Success Criteria
 - All features functional on deployed Vercel instance
-- CI pipeline passing with all unit tests green
 - Admin and student workflows both operational
 - Schedule generation produces conflict-free plans
 - PDF export generates clean, printable schedules

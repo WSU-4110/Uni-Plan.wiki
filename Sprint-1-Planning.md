@@ -15,7 +15,7 @@ Build the foundational frontend and backend structure for UniPlan, including the
 - Alyssa Mobley
 - Zachary Lukas
 - Nahyun Kim
-- MD HR Rahman
+- Habib
 
 ---
 
@@ -81,7 +81,7 @@ Build the foundational frontend and backend structure for UniPlan, including the
 | Alyssa Mobley | Login Page UI (FR-01), Course Search component (FR-02) |
 | Zachary Lukas | Time slot parser (JavaScript) |
 | Nahyun Kim | Time slot parser (Python) |
-| MD HR Rahman | Backend login/logout, Express → FastAPI migration |
+| Habib | Backend login/logout, Express → FastAPI migration |
 
 ---
 
@@ -97,7 +97,7 @@ Build the foundational frontend and backend structure for UniPlan, including the
 | `sprint1_issue#6_clicelee` | 02/18 | Jimin Lee |
 | `sprint1_issue#18_clicelee` | 02/18 | Jimin Lee |
 | `sprint1_issue#17_clicelee` | 02/19 | Jimin Lee |
-| `sprint1_issue#32_MHRO1Habib` | 02/19 | MD HR Rahman |
+| `sprint1_issue#32_MHRO1Habib` | 02/19 | Habib |
 
 ---
 

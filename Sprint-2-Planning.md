@@ -15,13 +15,13 @@ Integrate design patterns into the codebase, build the real database backend, im
 - Alyssa Mobley
 - Zachary Lukas
 - Nahyun Kim
-- MD HR Rahman
+- Habib
 
 ---
 
 ## Sprint 2 User Stories & Tasks
 
-### Design Patterns (Assignment 4)
+### Design Patterns
 
 #### Observer Pattern — Course Schedule Management
 > When a student adds or removes a course, all dependent UI components (WeeklySchedule, MySchedule, credit counter) update automatically.
@@ -109,7 +109,7 @@ Integrate design patterns into the codebase, build the real database backend, im
 | Alyssa Mobley | Facade pattern, Course Details modal (FR-06), Error messages (FR-07), 18-credit warning, search UI |
 | Zachary Lukas | Builder pattern, save/load plan endpoints, SQL queries |
 | Nahyun Kim | Strategy pattern, backend structure, courses router, DB connection, plan service, auth migration |
-| MD HR Rahman | Singleton pattern, login API with bcrypt, test accounts |
+| Habib | Singleton pattern, login API with bcrypt, test accounts |
 
 ---
 
@@ -124,7 +124,7 @@ Integrate design patterns into the codebase, build the real database backend, im
 | `sprint2_issue#45_clicelee` | 03/07 | Jimin Lee |
 | `sprint2_issue#47_alyssamoble2004` | 03/07 | Alyssa Mobley |
 | `sprint2_issue#48_nahyunkim036` | 03/08 | Nahyun Kim |
-| `sprint2_issue#50_Habib` | 03/08 | MD HR Rahman |
+| `sprint2_issue#50_Habib` | 03/08 | Habib |
 | `sprint2_issue#22_clicelee` | 03/10 | Jimin Lee |
 | `sprint2_issue#23_clicelee` | 03/10 | Jimin Lee |
 | `sprint2_issue#56_ZacharyLukas` | 03/11 | Zachary Lukas |
