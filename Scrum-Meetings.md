@@ -2,7 +2,7 @@
 
 Our team conducted scrum-style meetings twice a week (Tuesday and Thursday) throughout the project lifecycle. Each meeting lasted approximately 30–45 minutes, during which we reviewed progress, discussed blockers, and planned tasks for the next sprint period.
 
-**Participants:** Jimin Lee, Alyssa Mobley, Zachary Lukas, Nahyun Kim
+**Participants:** Jimin Lee, Alyssa Mobley, Zachary Lukas, Nahyun Kim, Habib Rahman
 
 ---
 
